@@ -1,4 +1,4 @@
-# Mutt Data Crypto Exam — End‑to‑End Guide (Docker + Postgres + Python 3.11 + Notebook)
+# Rolling Code Crypto Exam — End‑to‑End Guide (Docker + Postgres + Python 3.11 + Notebook)
 
 > This README documents everything needed to reproduce the solution: Docker setup, Postgres loading, environment variables, Python virtualenv + Jupyter in VS Code, SQL inspection, CLI usage, plotting, and conclusions on the linear‑regression notebook.  
 > We standardize on **Python 3.11** (you referred to it as “9.11”; using 3.11 avoids missing wheels on Windows and ensures pandas/numpy/scikit‑learn work out‑of‑the‑box).
